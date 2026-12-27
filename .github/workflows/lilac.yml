@@ -253,3 +253,5 @@ jobs:
             /usr/bin/rclone mount --daemon --allow-other ${{ env.RCLONE_REMOTE }} lilac/remote
           docker exec lilac sudo -iu lilac \
             /repocleaner.py
+          docker exec lilac sudo -iu lilac \
+            /usr/bin/rclone cleanup ${{ env.RCLONE_REMOTE }}
